@@ -1,0 +1,9 @@
+.env
+output/
+data/ingested.txt
+data/summary.txt
+data/prioritized.txt
+data/metrics.json
+__pycache__/
+.pytest_cache/
+*.pyc
